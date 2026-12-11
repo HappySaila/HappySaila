@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="315" viewBox="0 0 495 315" role="img" aria-label="GitHub stats, private work included"><title>GitHub stats, private work included</title><style>
+  .bg { fill: #ffffff; stroke: #d1d9e0; } .title { fill: #0969da; font: 600 16px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+  .label { fill: #59636e; font: 400 13px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+  .value { fill: #1f2328; font: 700 13px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+  .big { fill: #1f2328; font: 700 26px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+  .note { fill: #59636e; font: 400 11px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+  .l0 { fill: #eff2f5; } .l1 { fill: #aceebb; } .l2 { fill: #4ac26b; } .l3 { fill: #2da44e; } .l4 { fill: #116329; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; stroke: #3d444d; } .title { fill: #4493f8; } .label, .note { fill: #9198a1; }
+    .value, .big { fill: #f0f6fc; }
+    .l0 { fill: #151b23; } .l1 { fill: #033a16; } .l2 { fill: #196c2e; } .l3 { fill: #2ea043; } .l4 { fill: #56d364; }
+  }
+</style><rect class="bg" x="0.5" y="0.5" rx="6" width="494" height="314"/><text class="title" x="25" y="35">GitHub stats, private work included</text><text class="label" x="25" y="68">Contributions, all time</text><text class="value" x="470" y="68" text-anchor="end">958</text><text class="label" x="25" y="93">Contributions, last 12 months</text><text class="value" x="470" y="93" text-anchor="end">650</text><text class="label" x="25" y="118">Pull requests opened</text><text class="value" x="470" y="118" text-anchor="end">79</text><text class="label" x="25" y="143">Pull requests merged</text><text class="value" x="470" y="143" text-anchor="end">35</text><text class="label" x="25" y="168">Pull requests reviewed</text><text class="value" x="470" y="168" text-anchor="end">16</text><text class="label" x="25" y="193">Commits</text><text class="value" x="470" y="193" text-anchor="end">383</text><text class="label" x="25" y="218">Repos contributed to</text><text class="value" x="470" y="218" text-anchor="end">30</text><text class="label" x="25" y="243">Current streak</text><text class="value" x="470" y="243" text-anchor="end">6 days</text><text class="label" x="25" y="268">Longest streak</text><text class="value" x="470" y="268" text-anchor="end">9 days</text><text class="note" x="25" y="297">Updated 2026-12-11</text></svg>
