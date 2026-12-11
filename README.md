@@ -59,6 +59,12 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 
 ### My GitHub Stats
 
-<a href="https://github.com/HappySaila">
-  <img src="https://streak-stats.demolab.com?user=HappySaila&theme=default&hide_border=true" alt="GitHub streak">
-</a>
+Most of my work lives in private and company repos, so these cards count it too. They refresh every time I sync my machines.
+
+<p>
+  <img src="stats/overview.svg" width="49%" alt="GitHub stats, private work included">
+  <img src="stats/languages.svg" width="49%" alt="Languages I work in">
+</p>
+<p>
+  <img src="stats/activity.svg" width="100%" alt="Contribution activity, private work included">
+</p>
