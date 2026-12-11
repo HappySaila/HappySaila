@@ -1,4 +1,4 @@
-<h1>Hi <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="36" alt="🐉"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30a/512.gif" width="36" alt="🌊"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f375/512.gif" width="36" alt="🍵"> My name is Grant Wilson</h1>
+<h1>Hi <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30a/512.gif" width="36" alt="🌊"> My name is Grant Wilson <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="36" alt="🐉"> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f375/512.gif" width="36" alt="🍵"></h1>
 
 <a href="https://grant-wilson.cv">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=3000&color=2F81F7&vCenter=true&width=600&lines=AI+Architect+%26+Software+Engineer;Golang%2C+GCP+and+AI+systems;Claude+Certified+AI+Architect+Professional;Building+agentic+software+with+Claude+Code" alt="Typing intro">
