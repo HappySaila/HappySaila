@@ -41,7 +41,7 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 | 2018 – 2019 | [Luno](https://www.luno.com) · Cape Town | Backend Engineer | Go, AWS |
 | 2016 – 2018 | [ACI Worldwide](https://www.aciworldwide.com) · Centurion | Intermediate Backend Engineer | Java, SQL, Azure |
 
-🎓 **University of Cape Town**: BSc Computer Science and 3D Distributed Games Design
+🎓 **[University of Cape Town](https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf)**: BSc Computer Science and 3D Distributed Games Design
 
 ## Socials
 
@@ -54,19 +54,7 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 ## Badges
 
 <p>
-  <img src="https://img.shields.io/badge/Claude_Certified-AI_Architect_Professional-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Certified AI Architect Professional">
-  <img src="https://img.shields.io/badge/TEFL-120_hours-0A66C2?style=for-the-badge" alt="TEFL certified">
-  <img src="https://img.shields.io/badge/UCT-BSc_Computer_Science-003C71?style=for-the-badge" alt="UCT BSc">
-</p>
-
-### My GitHub Stats
-
-Most of my work lives in private and company repos, so these cards count it too. They refresh every time I sync my machines.
-
-<p>
-  <img src="stats/overview.svg" width="49%" alt="GitHub stats, private work included">
-  <img src="stats/languages.svg" width="49%" alt="Languages I work in">
-</p>
-<p>
-  <img src="stats/activity.svg" width="100%" alt="Contribution activity, private work included">
+  <a href="https://grant-wilson.cv/artifacts/taivara/taivara-ccar-p-certificate.pdf"><img src="https://img.shields.io/badge/Claude_Certified-AI_Architect_Professional-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Certified AI Architect Professional"></a>
+  <a href="https://grant-wilson.cv/artifacts/tefl-china/tefl-120-hour-certificate.pdf"><img src="https://img.shields.io/badge/TEFL-120_hours-0A66C2?style=for-the-badge" alt="TEFL certified"></a>
+  <a href="https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf"><img src="https://img.shields.io/badge/UCT-BSc_Computer_Science-003C71?style=for-the-badge" alt="UCT BSc"></a>
 </p>
