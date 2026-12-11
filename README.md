@@ -16,7 +16,9 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 - 🧠 I've been learning Mandarin since 2014 (我還在學中文) and I've taught English in China and Taiwan
 - 🤝 I'm open to contract work on AI systems, Go backends and cloud migrations
 - ♟️ My online chess rating peaked at 2169
-- ⚡ I sometimes code on a [steno keyboard](https://github.com/HappySaila/steno-dictionaries)
+- ⚡ Colemak 139wpm + [stenography](https://github.com/HappySaila/steno-dictionaries)
+- 🛹 Skateboarding
+- 🤸 Handstands
 
 ## Skills
 
