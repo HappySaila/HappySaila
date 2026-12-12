@@ -66,8 +66,7 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 | 2020 – 2023 | [Celbux](https://celbux.com) · Centurion | Senior Backend Engineer | Go, GCP, Pub/Sub, BigQuery, Kubernetes, Java |
 | 2018 – 2019 | [Luno](https://www.luno.com) · Cape Town | Backend Engineer | Go, AWS |
 | 2016 – 2018 | [ACI Worldwide](https://www.aciworldwide.com) · Centurion | Intermediate Backend Engineer | Java, SQL, Azure |
-
-🎓 **[University of Cape Town](https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf)**: BSc Computer Science and 3D Distributed Games Design
+| 2014 – 2016 | [University of Cape Town](https://uct.ac.za) · Cape Town | Student | [BSc Computer Science and 3D Distributed Games Design](https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf) |
 
 ## Socials
 
