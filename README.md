@@ -68,18 +68,13 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 | 2016 – 2018 | [ACI Worldwide](https://www.aciworldwide.com) · Centurion | Intermediate Backend Engineer | Java, SQL, Azure |
 | 2014 – 2016 | [University of Cape Town](https://uct.ac.za) · Cape Town | Student | [BSc Computer Science and 3D Distributed Games Design](https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf) |
 
-## Socials
+## Links
 
 <p>
-  <a href="https://grant-wilson.cv"><img src="https://img.shields.io/badge/CV-grant--wilson.cv-2F81F7?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
-  <a href="https://fynbosdigital.co.za"><img src="https://img.shields.io/badge/Fynbos_Digital-studio-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Fynbos Digital"></a>
-  <a href="https://github.com/HappySaila"><img src="https://img.shields.io/badge/GitHub-HappySaila-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
-
-## Badges
-
-<p>
-  <a href="https://grant-wilson.cv/artifacts/taivara/taivara-ccar-p-certificate.pdf"><img src="https://img.shields.io/badge/Claude_Certified-AI_Architect_Professional-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Certified AI Architect Professional"></a>
-  <a href="https://grant-wilson.cv/artifacts/tefl-china/tefl-120-hour-certificate.pdf"><img src="https://img.shields.io/badge/TEFL-120_hours-0A66C2?style=for-the-badge" alt="TEFL certified"></a>
-  <a href="https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf"><img src="https://img.shields.io/badge/UCT-BSc_Computer_Science-003C71?style=for-the-badge" alt="UCT BSc"></a>
+  <a href="https://grant-wilson.cv"><img src="badges/cv.svg" alt="CV: grant-wilson.cv" title="CV: grant-wilson.cv"></a><br>
+  <a href="https://fynbosdigital.co.za"><img src="badges/fynbos-digital.svg" alt="Fynbos Digital: studio" title="Fynbos Digital: studio"></a><br>
+  <a href="https://github.com/HappySaila"><img src="badges/github.svg" alt="GitHub: HappySaila" title="GitHub: HappySaila"></a><br>
+  <a href="https://grant-wilson.cv/artifacts/taivara/taivara-ccar-p-certificate.pdf"><img src="badges/claude-certified.svg" alt="Claude Certified: AI Architect Professional" title="Claude Certified: AI Architect Professional"></a><br>
+  <a href="https://grant-wilson.cv/artifacts/tefl-china/tefl-120-hour-certificate.pdf"><img src="badges/tefl.svg" alt="TEFL: 120 hours" title="TEFL: 120 hours"></a><br>
+  <a href="https://grant-wilson.cv/artifacts/university-of-cape-town/uct-degree.pdf"><img src="badges/uct.svg" alt="UCT: BSc Computer Science" title="UCT: BSc Computer Science"></a>
 </p>
