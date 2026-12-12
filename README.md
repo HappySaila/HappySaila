@@ -57,19 +57,19 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 ## Experience
 
 <p>
-  <a href="https://antragplus.de"><img src="https://img.shields.io/badge/AntragPlus-30363D?style=for-the-badge" alt="AntragPlus" title="AntragPlus"></a>
-  <a href="https://fynbosdigital.co.za"><img src="https://img.shields.io/badge/Fynbos_Digital-30363D?style=for-the-badge" alt="Fynbos Digital" title="Fynbos Digital"></a>
-  <a href="https://www.taivara.com"><img src="https://img.shields.io/badge/Taivara-30363D?style=for-the-badge" alt="Taivara" title="Taivara"></a>
-  <a href="https://www.adg.io"><img src="https://img.shields.io/badge/Accelera_Digital_Group-30363D?style=for-the-badge" alt="Accelera Digital Group" title="Accelera Digital Group"></a>
-  <a href="https://www.scrums.com"><img src="https://img.shields.io/badge/SovTech_%2F_Scrums-30363D?style=for-the-badge" alt="SovTech / Scrums" title="SovTech / Scrums"></a>
-  <a href="https://celbux.com"><img src="https://img.shields.io/badge/Celbux-30363D?style=for-the-badge" alt="Celbux" title="Celbux"></a>
-  <a href="https://blockbytes.net"><img src="https://img.shields.io/badge/Blockbytes-30363D?style=for-the-badge" alt="Blockbytes" title="Blockbytes"></a>
-  <a href="https://github.com/Masks-for-Africa"><img src="https://img.shields.io/badge/Masks_For_Africa-30363D?style=for-the-badge" alt="Masks For Africa" title="Masks For Africa"></a>
-  <a href="https://grant-wilson.cv"><img src="https://img.shields.io/badge/Zhongshan_Jizhong_Sanxin_Bilingual_School-30363D?style=for-the-badge" alt="Zhongshan Jizhong Sanxin Bilingual School" title="Zhongshan Jizhong Sanxin Bilingual School"></a>
-  <a href="https://www.luno.com"><img src="https://img.shields.io/badge/Luno-30363D?style=for-the-badge" alt="Luno" title="Luno"></a>
-  <a href="https://www.aciworldwide.com"><img src="https://img.shields.io/badge/ACI_Worldwide-30363D?style=for-the-badge" alt="ACI Worldwide" title="ACI Worldwide"></a>
-  <a href="https://blablablastudios.com"><img src="https://img.shields.io/badge/Blablabla_Studios-30363D?style=for-the-badge" alt="Blablabla Studios" title="Blablabla Studios"></a>
-  <a href="https://www.fuzzylogicstudio.io"><img src="https://img.shields.io/badge/Fuzzy_Logic_Studio-30363D?style=for-the-badge" alt="Fuzzy Logic Studio" title="Fuzzy Logic Studio"></a>
+  <a href="https://antragplus.de"><img src="badges/companies/antragplus.svg" alt="AntragPlus" title="AntragPlus"></a>
+  <a href="https://fynbosdigital.co.za"><img src="badges/companies/fynbos-digital.svg" alt="Fynbos Digital" title="Fynbos Digital"></a>
+  <a href="https://www.taivara.com"><img src="badges/companies/taivara.svg" alt="Taivara" title="Taivara"></a>
+  <a href="https://www.adg.io"><img src="badges/companies/accelera-digital-group.svg" alt="Accelera Digital Group" title="Accelera Digital Group"></a>
+  <a href="https://www.scrums.com"><img src="badges/companies/sovtech-scrums.svg" alt="SovTech / Scrums" title="SovTech / Scrums"></a>
+  <a href="https://celbux.com"><img src="badges/companies/celbux.svg" alt="Celbux" title="Celbux"></a>
+  <a href="https://blockbytes.net"><img src="badges/companies/blockbytes.svg" alt="Blockbytes" title="Blockbytes"></a>
+  <a href="https://github.com/Masks-for-Africa"><img src="badges/companies/masks-for-africa.svg" alt="Masks For Africa" title="Masks For Africa"></a>
+  <a href="https://grant-wilson.cv"><img src="badges/companies/zhongshan-jizhong-sanxin.svg" alt="Zhongshan Jizhong Sanxin Bilingual School" title="Zhongshan Jizhong Sanxin Bilingual School"></a>
+  <a href="https://www.luno.com"><img src="badges/companies/luno.svg" alt="Luno" title="Luno"></a>
+  <a href="https://www.aciworldwide.com"><img src="badges/companies/aci-worldwide.svg" alt="ACI Worldwide" title="ACI Worldwide"></a>
+  <a href="https://blablablastudios.com"><img src="badges/companies/blablabla-studios.svg" alt="Blablabla Studios" title="Blablabla Studios"></a>
+  <a href="https://www.fuzzylogicstudio.io"><img src="badges/companies/fuzzy-logic-studio.svg" alt="Fuzzy Logic Studio" title="Fuzzy Logic Studio"></a>
 </p>
 
 | When | Where | Role | Stack |
