@@ -23,9 +23,34 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 ## Skills
 
 <p>
-  <a href="https://grant-wilson.cv">
-    <img src="https://skillicons.dev/icons?i=go,gcp,ts,js,react,nextjs,nodejs,express,postgres,redis,aws,terraform,firebase,docker,kubernetes,java,py,ruby,rails,cpp,cs,git,githubactions,bash,linux,apple,vscode&perline=14" alt="Skills">
-  </a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="Go" title="Go"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" title="Google Cloud"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" title="Express"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" title="Redis"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" title="AWS"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=terraform" width="48" height="48" alt="Terraform" title="Terraform"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" title="Firebase"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker"></a>
+  <br>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=kubernetes" width="48" height="48" alt="Kubernetes" title="Kubernetes"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=ruby" width="48" height="48" alt="Ruby" title="Ruby"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=rails" width="48" height="48" alt="Ruby on Rails" title="Ruby on Rails"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" title="C++"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" title="C#"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" title="Bash"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=apple" width="48" height="48" alt="macOS" title="macOS"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code"></a>
 </p>
 
 ## Experience
