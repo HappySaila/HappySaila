@@ -57,19 +57,19 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
 ## Experience
 
 <p>
-  <a href="https://antragplus.de"><img src="badges/companies/antragplus.svg" alt="AntragPlus" title="AntragPlus"></a>
-  <a href="https://fynbosdigital.co.za"><img src="badges/companies/fynbos-digital.svg" alt="Fynbos Digital" title="Fynbos Digital"></a>
-  <a href="https://www.taivara.com"><img src="badges/companies/taivara.svg" alt="Taivara" title="Taivara"></a>
-  <a href="https://www.adg.io"><img src="badges/companies/accelera-digital-group.svg" alt="Accelera Digital Group" title="Accelera Digital Group"></a>
-  <a href="https://www.scrums.com"><img src="badges/companies/sovtech-scrums.svg" alt="SovTech / Scrums" title="SovTech / Scrums"></a>
-  <a href="https://celbux.com"><img src="badges/companies/celbux.svg" alt="Celbux" title="Celbux"></a>
-  <a href="https://blockbytes.net"><img src="badges/companies/blockbytes.svg" alt="Blockbytes" title="Blockbytes"></a>
-  <a href="https://github.com/Masks-for-Africa"><img src="badges/companies/masks-for-africa.svg" alt="Masks For Africa" title="Masks For Africa"></a>
-  <a href="https://grant-wilson.cv"><img src="badges/companies/zhongshan-jizhong-sanxin.svg" alt="Zhongshan Jizhong Sanxin Bilingual School" title="Zhongshan Jizhong Sanxin Bilingual School"></a>
-  <a href="https://www.luno.com"><img src="badges/companies/luno.svg" alt="Luno" title="Luno"></a>
-  <a href="https://www.aciworldwide.com"><img src="badges/companies/aci-worldwide.svg" alt="ACI Worldwide" title="ACI Worldwide"></a>
-  <a href="https://blablablastudios.com"><img src="badges/companies/blablabla-studios.svg" alt="Blablabla Studios" title="Blablabla Studios"></a>
-  <a href="https://www.fuzzylogicstudio.io"><img src="badges/companies/fuzzy-logic-studio.svg" alt="Fuzzy Logic Studio" title="Fuzzy Logic Studio"></a>
+  <a href="https://antragplus.de"><img src="badges/companies/antragplus.svg" width="48" height="48" alt="AntragPlus" title="AntragPlus"></a>
+  <a href="https://fynbosdigital.co.za"><img src="badges/companies/fynbos-digital.svg" width="48" height="48" alt="Fynbos Digital" title="Fynbos Digital"></a>
+  <a href="https://www.taivara.com"><img src="badges/companies/taivara.svg" width="48" height="48" alt="Taivara" title="Taivara"></a>
+  <a href="https://www.adg.io"><img src="badges/companies/accelera-digital-group.svg" width="48" height="48" alt="Accelera Digital Group" title="Accelera Digital Group"></a>
+  <a href="https://www.scrums.com"><img src="badges/companies/sovtech-scrums.svg" width="48" height="48" alt="SovTech / Scrums" title="SovTech / Scrums"></a>
+  <a href="https://celbux.com"><img src="badges/companies/celbux.svg" width="48" height="48" alt="Celbux" title="Celbux"></a>
+  <a href="https://blockbytes.net"><img src="badges/companies/blockbytes.svg" width="48" height="48" alt="Blockbytes" title="Blockbytes"></a>
+  <a href="https://github.com/Masks-for-Africa"><img src="badges/companies/masks-for-africa.svg" width="48" height="48" alt="Masks For Africa" title="Masks For Africa"></a>
+  <a href="https://grant-wilson.cv"><img src="badges/companies/zhongshan-jizhong-sanxin.svg" width="48" height="48" alt="Zhongshan Jizhong Sanxin Bilingual School" title="Zhongshan Jizhong Sanxin Bilingual School"></a>
+  <a href="https://www.luno.com"><img src="badges/companies/luno.svg" width="48" height="48" alt="Luno" title="Luno"></a>
+  <a href="https://www.aciworldwide.com"><img src="badges/companies/aci-worldwide.svg" width="48" height="48" alt="ACI Worldwide" title="ACI Worldwide"></a>
+  <a href="https://blablablastudios.com"><img src="badges/companies/blablabla-studios.svg" width="48" height="48" alt="Blablabla Studios" title="Blablabla Studios"></a>
+  <a href="https://www.fuzzylogicstudio.io"><img src="badges/companies/fuzzy-logic-studio.svg" width="48" height="48" alt="Fuzzy Logic Studio" title="Fuzzy Logic Studio"></a>
 </p>
 
 | When | Where | Role | Stack |
