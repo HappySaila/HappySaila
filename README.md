@@ -68,8 +68,7 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
   <a href="https://grant-wilson.cv"><img src="badges/companies/zhongshan-jizhong-sanxin.svg" width="48" height="48" alt="Zhongshan Jizhong Sanxin Bilingual School" title="Zhongshan Jizhong Sanxin Bilingual School"></a>
   <a href="https://www.luno.com"><img src="badges/companies/luno.svg" width="48" height="48" alt="Luno" title="Luno"></a>
   <a href="https://www.aciworldwide.com"><img src="badges/companies/aci-worldwide.svg" width="48" height="48" alt="ACI Worldwide" title="ACI Worldwide"></a>
-  <a href="https://blablablastudios.com"><img src="badges/companies/blablabla-studios.svg" width="48" height="48" alt="Blablabla Studios" title="Blablabla Studios"></a>
-  <a href="https://www.fuzzylogicstudio.io"><img src="badges/companies/fuzzy-logic-studio.svg" width="48" height="48" alt="Fuzzy Logic Studio" title="Fuzzy Logic Studio"></a>
+  <a href="https://www.fuzzylogicstudio.io"><img src="badges/companies/fuzzy-logic-studio.svg" width="48" height="48" alt="Fuzzy Logic Studio / Blablabla Studios (internships)" title="Fuzzy Logic Studio / Blablabla Studios (internships)"></a>
 </p>
 
 | When | Where | Role | Stack |
