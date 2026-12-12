@@ -50,6 +50,7 @@ Hey! I'm Grant, a backend-leaning full-stack engineer from Cape Town with 10+ ye
   <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" title="Bash"></a>
   <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux"></a>
   <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=apple" width="48" height="48" alt="macOS" title="macOS"></a>
+  <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=windows" width="48" height="48" alt="Windows" title="Windows"></a>
   <a href="https://grant-wilson.cv"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" title="VS Code"></a>
 </p>
 
